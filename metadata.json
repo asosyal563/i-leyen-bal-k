@@ -1,0 +1,6 @@
+{
+  "name": "İşliyen Balık Evi",
+  "description": "Antalya Konyaaltı (Altınkum) bölgesinde taze günlük balık, zengin meze seçkisi, üst kat VIP salon ve dijital QR menü sunan İşliyen Balık Evi resmi web sitesi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

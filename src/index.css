@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /* Brand Palette inspired by İşliyen Balık Evi logo & Mediterranean dining room */
+  --color-navy-950: #071626;
+  --color-navy-900: #0b2239;
+  --color-navy-800: #133252;
+  --color-navy-700: #1d4670;
+  --color-aegean-700: #0c5f70;
+  --color-aegean-600: #0e7488;
+  --color-aegean-50: #eef7f9;
+  --color-saffron-600: #c47e21;
+  --color-saffron-500: #e0983a;
+  --color-saffron-100: #fbf0df;
+  --color-salt-50: #f8fafc;
+  --color-salt-100: #f1f5f8;
+  --color-salt-200: #e2e9ef;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 84px;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for horizontal strips & modal */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
